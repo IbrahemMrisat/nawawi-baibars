@@ -1,0 +1,103 @@
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+Gemfile.lock
+
+# Dependencies
+node_modules/
+*.gem
+*.gemspec
+
+# IDE and Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Build
+dist/
+build/
+*.log
+npm-debug.log
+yarn-error.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*_old
+
+# Cache
+.cache/
+.cache
+cache/
+
+# Dependency directories
+.ruby-version
+.ruby-gemset
+
+# CloudFlare Pages
+wrangler.toml
+
+# Local testing
+.serve/
+_site/
+
+# Exclude folders
+node_modules/
+vendor/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+._.DS_Store
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor temp files
+*~
+*.swp
+*.swo
+*.swn
+*.bak
+.*.bak
+
+# IDE specific files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+.idea/*
+!.idea/runConfigurations
+*.iml
+*.iws
+*.ipr
+
+# MacOS
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+*.lnk
+$RECYCLE.BIN/
