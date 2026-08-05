@@ -127,7 +127,71 @@
             width: 100%;
         }
 
-        .lang-switch {
+        /* Dropdown Menu Styles */
+        .nav-dropdown {
+            position: relative;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background: linear-gradient(135deg, rgba(26, 71, 42, 0.98) 0%, rgba(26, 71, 42, 0.95) 100%);
+            list-style: none;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 1rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            min-width: 280px;
+            border: 1px solid rgba(212, 165, 116, 0.3);
+        }
+
+        .nav-dropdown.active .dropdown-menu {
+            display: block;
+            animation: slideDown 0.3s ease-out;
+        }
+
+        .dropdown-menu li {
+            border-bottom: 1px solid rgba(212, 165, 116, 0.2);
+        }
+
+        .dropdown-menu li:last-child {
+            border-bottom: none;
+        }
+
+        .dropdown-menu a {
+            display: block;
+            padding: 1rem 1.5rem;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s var(--transition);
+            position: static !important;
+        }
+
+        .dropdown-menu a::after {
+            display: none !important;
+        }
+
+        .dropdown-menu li:hover a {
+            background: rgba(212, 165, 116, 0.2);
+            padding-right: 2rem;
+            color: var(--gold);
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+     .lang-switch {
             display: flex;
             gap: 0.5rem;
             align-items: center;
@@ -222,7 +286,31 @@
             justify-content: center;
             flex-wrap: wrap;
         }
+        .lang-switch {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50px;
+            padding: 0.5rem;
+        }
 
+        .lang-btn {
+            background: none;
+            border: none;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s var(--transition);
+        }
+
+        .lang-btn.active {
+            background: var(--gold);
+            color: var(--primary);
+            box-shadow: 0 4px 15px rgba(212, 165, 116, 0.3);
+        }
         .btn {
             padding: 1rem 2rem;
             border: none;
@@ -325,6 +413,16 @@
         .content-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 8px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Monograph Cards Hover Effect */
+        a:has(.content-card):hover .grad-top {
+            opacity: 1 !important;
+        }
+
+        a:has(.content-card):hover .content-card {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
         }
 
         .content-card h3 {
@@ -790,6 +888,14 @@
                     <li><a href="#content" id="nav-content">المحتوى</a></li>
                     <li><a href="#sources" id="nav-sources">المصادر</a></li>
                     <li><a href="#conclusions" id="nav-conclusions">الخلاصات</a></li>
+                    <li class="nav-dropdown">
+                        <a href="#" id="nav-monograph" onclick="event.preventDefault(); this.parentElement.classList.toggle('active');">📚 الدراسة الكاملة ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="monograph1.html" id="nav-mono1">الجزء الأول: السياق التاريخي</a></li>
+                            <li><a href="monograph2.html" id="nav-mono2">الجزء الثاني: الحوارات والمراسلات</a></li>
+                            <li><a href="monograph3.html" id="nav-mono3">الجزء الثالث: تحليل المصادر</a></li>
+                        </ul>
+                    </li>
                 </ul>
                 <div class="lang-switch">
                     <button class="lang-btn active" data-lang="ar" id="ar-btn">العربية</button>
@@ -1122,7 +1228,79 @@
                 </div>
             </section>
 
-            <!-- Call to Action -->
+            <!-- Monograph Study Section -->
+            <section id="monograph-study" style="margin: 4rem 0;">
+                <h2 class="section-title" id="sec-monograph">📚 الدراسة الكاملة والموثقة</h2>
+                <div class="content-card" style="text-align: center; padding: 2rem;">
+                    <p id="mono-intro-text" style="font-size: 1.1rem; margin-bottom: 2rem; line-height: 1.8;">
+                        تم إنشاء دراسة أكاديمية شاملة وموثقة بالكامل <strong>(25,000 كلمة)</strong> في ثلاثة أجزاء متكاملة، تحتوي على:
+                    </p>
+                    <div style="background: rgba(212, 165, 116, 0.1); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; border-left: 4px solid var(--gold);">
+                        <ul style="list-style: none; text-align: right;">
+                            <li style="margin: 0.5rem 0;">✓ تحليل عميق وموثق للحوارات والمراسلات</li>
+                            <li style="margin: 0.5rem 0;">✓ مصادر أولية وثانوية موثوقة ومرجعية</li>
+                            <li style="margin: 0.5rem 0;">✓ نقد أكاديمي شامل للمصادر التاريخية</li>
+                            <li style="margin: 0.5rem 0;">✓ روابط للمزيد من البحث والدراسة</li>
+                            <li style="margin: 0.5rem 0;">✓ دليل البحث الإضافي والمكتبات الموصى بها</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <!-- Part 1 Card -->
+                    <a href="monograph1.html" style="text-decoration: none;">
+                        <div class="content-card" style="height: 100%; transition: all 0.3s ease; cursor: pointer; border-left: 4px solid var(--gold); position: relative; overflow: hidden;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--gold), var(--accent)); opacity: 0; transition: opacity 0.3s ease;" class="grad-top"></div>
+                            <h3 id="mono-part1-title" style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">الجزء الأول</h3>
+                            <p id="mono-part1-subtitle" style="color: var(--accent); font-weight: 600; margin-bottom: 1rem;">السياق التاريخي والمنهجية</p>
+                            <p id="mono-part1-text" style="color: var(--text-muted); margin-bottom: 1rem; line-height: 1.7;">
+                                المقدمة الشاملة، السياق التاريخي، سيرة الإمام النووي والسلطان بيبرس، دمشق كمركز علمي عالمي، والمصادر الموثوقة.
+                            </p>
+                            <p id="mono-part1-meta" style="color: var(--accent); font-size: 0.9rem; font-weight: 600;">
+                                ⏱️ وقت القراءة: 30-45 دقيقة | 📄 حوالي 7,500 كلمة
+                            </p>
+                        </div>
+                    </a>
+
+                    <!-- Part 2 Card -->
+                    <a href="monograph2.html" style="text-decoration: none;">
+                        <div class="content-card" style="height: 100%; transition: all 0.3s ease; cursor: pointer; border-left: 4px solid var(--secondary); position: relative; overflow: hidden;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--secondary), var(--accent)); opacity: 0; transition: opacity 0.3s ease;" class="grad-top"></div>
+                            <h3 id="mono-part2-title" style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">الجزء الثاني</h3>
+                            <p id="mono-part2-subtitle" style="color: var(--accent); font-weight: 600; margin-bottom: 1rem;">الحوارات والمراسلات الموثقة</p>
+                            <p id="mono-part2-text" style="color: var(--text-muted); margin-bottom: 1rem; line-height: 1.7;">
+                                الحادثة الأولى والثانية بالتفاصيل، الرسائل والحوارات، التحليل الفقهي والقانوني، نتائج التفاعل والدروس المستفادة.
+                            </p>
+                            <p id="mono-part2-meta" style="color: var(--accent); font-size: 0.9rem; font-weight: 600;">
+                                ⏱️ وقت القراءة: 45-60 دقيقة | 📄 حوالي 10,000 كلمة
+                            </p>
+                        </div>
+                    </a>
+
+                    <!-- Part 3 Card -->
+                    <a href="monograph3.html" style="text-decoration: none;">
+                        <div class="content-card" style="height: 100%; transition: all 0.3s ease; cursor: pointer; border-left: 4px solid var(--primary); position: relative; overflow: hidden;">
+                            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(90deg, var(--primary), var(--gold)); opacity: 0; transition: opacity 0.3s ease;" class="grad-top"></div>
+                            <h3 id="mono-part3-title" style="color: var(--primary); margin-bottom: 1rem; font-size: 1.3rem;">الجزء الثالث</h3>
+                            <p id="mono-part3-subtitle" style="color: var(--accent); font-weight: 600; margin-bottom: 1rem;">تحليل المصادر والمراجع</p>
+                            <p id="mono-part3-text" style="color: var(--text-muted); margin-bottom: 1rem; line-height: 1.7;">
+                                نقد المصادر الأولية والثانوية، تقييم الروايات المختلفة، البيبليوغرافيا الكاملة، دليل البحث الإضافي والمكتبات الموصى بها.
+                            </p>
+                            <p id="mono-part3-meta" style="color: var(--accent); font-size: 0.9rem; font-weight: 600;">
+                                ⏱️ وقت القراءة: 30-40 دقيقة | 📄 حوالي 8,000 كلمة
+                            </p>
+                        </div>
+                    </a>
+                </div>
+
+                <div style="text-align: center; margin-top: 2rem;">
+                    <p id="mono-total-text" style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1rem;">
+                        <strong>الإجمالي: 25,000+ كلمة | وقت القراءة الكلي: 2-3 ساعات</strong>
+                    </p>
+                </div>
+            </section>
+
+            
             <section style="margin: 4rem 0;">
                 <div class="content-card" style="text-align: center; padding: 3rem;">
                     <h3 id="cta-title">هل تريد معرفة المزيد؟</h3>
@@ -1130,7 +1308,8 @@
                         قمنا بإنشاء دراسة شاملة وموثقة بالكامل (25,000 كلمة) تحتوي على تحليل عميق، مصادر موثوقة، وروابط للمزيد من البحث.
                     </p>
                     <div class="cta-buttons" style="justify-content: center;">
-                        <a href="#sources" class="btn btn-primary" id="cta-btn">اعرف عن المصادر</a>
+                        <a href="monograph1.html" class="btn btn-primary" id="cta-btn">اقرأ الدراسة الكاملة</a>
+                        <a href="#sources" class="btn btn-secondary" id="cta-btn-sources">اعرف عن المصادر</a>
                     </div>
                 </div>
             </section>
@@ -1153,14 +1332,26 @@
                     <li><a href="#content" id="footer-link2">المحتوى الرئيسي</a></li>
                     <li><a href="#sources" id="footer-link3">المصادر</a></li>
                     <li><a href="#conclusions" id="footer-link4">الخلاصات</a></li>
+                    <li style="margin-top: 1rem; border-top: 1px solid rgba(212, 165, 116, 0.3); padding-top: 1rem;">
+                        <strong style="color: var(--gold);">📚 الدراسة الكاملة:</strong>
+                    </li>
+                    <li><a href="monograph1.html">الجزء الأول: السياق التاريخي</a></li>
+                    <li><a href="monograph2.html">الجزء الثاني: الحوارات والمراسلات</a></li>
+                    <li><a href="monograph3.html">الجزء الثالث: تحليل المصادر</a></li>
                 </ul>
             </div>
             <div class="footer-section">
                 <h4 id="footer-sources">مصادر موثوقة</h4>
                 <ul>
-                    <li><a href="#" id="footer-source1">تُحْفَة الطالبين</a></li>
-                    <li><a href="#" id="footer-source2">تاريخ الملك الظاهر</a></li>
-                    <li><a href="#" id="footer-source3">أبحاث أكاديمية</a></li>
+                    <li><a href="monograph3.html#bibliography">تُحْفَة الطالبين</a></li>
+                    <li><a href="monograph3.html#bibliography">تاريخ الملك الظاهر</a></li>
+                    <li><a href="monograph3.html#secondary">أبحاث أكاديمية</a></li>
+                    <li style="margin-top: 1rem; border-top: 1px solid rgba(212, 165, 116, 0.3); padding-top: 1rem;">
+                        <strong style="color: var(--gold);">📖 اقرأ التفاصيل:</strong>
+                    </li>
+                    <li><a href="monograph1.html#sources">قائمة المصادر الأولية</a></li>
+                    <li><a href="monograph3.html#bibliography">البيبليوغرافيا الكاملة</a></li>
+                    <li><a href="monograph3.html#research-guide">دليل البحث الإضافي</a></li>
                 </ul>
             </div>
         </div>
@@ -1181,6 +1372,10 @@
                 'nav-content': 'المحتوى',
                 'nav-sources': 'المصادر',
                 'nav-conclusions': 'الخلاصات',
+                'nav-monograph': '📚 الدراسة الكاملة ▼',
+                'nav-mono1': 'الجزء الأول: السياق التاريخي',
+                'nav-mono2': 'الجزء الثاني: الحوارات والمراسلات',
+                'nav-mono3': 'الجزء الثالث: تحليل المصادر',
                 'hero-title': 'الحوارات بين الإمام النووي والسلطان الظاهر بيبرس',
                 'hero-subtitle': 'دراسة موثقة شاملة للتفاعل التاريخي بين عالم ومحارب في العصر المملوكي',
                 'btn-read': 'اقرأ الدراسة',
@@ -1311,9 +1506,25 @@
                 'concl-kp3-text': 'الدروس المستفادة لا تزال معاصرة وذات صلة بالعلاقات الحكومية الحديثة',
                 'concl-kp4': '✨ الخلود',
                 'concl-kp4-text': 'التاريخ تذكّر الناس بالشجاعة الأخلاقية والمبادئ الثابتة أكثر من الانتصارات العسكرية',
+                'sec-monograph': '📚 الدراسة الكاملة والموثقة',
+                'mono-intro-text': 'تم إنشاء دراسة أكاديمية شاملة وموثقة بالكامل (25,000 كلمة) في ثلاثة أجزاء متكاملة',
+                'mono-part1-title': 'الجزء الأول',
+                'mono-part1-subtitle': 'السياق التاريخي والمنهجية',
+                'mono-part1-text': 'المقدمة الشاملة، السياق التاريخي، سيرة الإمام النووي والسلطان بيبرس، دمشق كمركز علمي عالمي، والمصادر الموثوقة.',
+                'mono-part1-meta': '⏱️ وقت القراءة: 30-45 دقيقة | 📄 حوالي 7,500 كلمة',
+                'mono-part2-title': 'الجزء الثاني',
+                'mono-part2-subtitle': 'الحوارات والمراسلات الموثقة',
+                'mono-part2-text': 'الحادثة الأولى والثانية بالتفاصيل، الرسائل والحوارات، التحليل الفقهي والقانوني، نتائج التفاعل والدروس المستفادة.',
+                'mono-part2-meta': '⏱️ وقت القراءة: 45-60 دقيقة | 📄 حوالي 10,000 كلمة',
+                'mono-part3-title': 'الجزء الثالث',
+                'mono-part3-subtitle': 'تحليل المصادر والمراجع',
+                'mono-part3-text': 'نقد المصادر الأولية والثانوية، تقييم الروايات المختلفة، البيبليوغرافيا الكاملة، دليل البحث الإضافي والمكتبات الموصى بها.',
+                'mono-part3-meta': '⏱️ وقت القراءة: 30-40 دقيقة | 📄 حوالي 8,000 كلمة',
+                'mono-total-text': 'الإجمالي: 25,000+ كلمة | وقت القراءة الكلي: 2-3 ساعات',
                 'cta-title': 'هل تريد معرفة المزيد؟',
                 'cta-text': 'قمنا بإنشاء دراسة شاملة وموثقة بالكامل (25,000 كلمة) تحتوي على تحليل عميق، مصادر موثوقة، وروابط للمزيد من البحث.',
-                'cta-btn': 'اعرف عن المصادر',
+                'cta-btn': 'اقرأ الدراسة الكاملة',
+                'cta-btn-sources': 'اعرف عن المصادر',
                 'footer-about': 'عن الدراسة',
                 'footer-about-text': 'دراسة أكاديمية موثقة شاملة عن التفاعل التاريخي بين الإمام النووي والسلطان الظاهر بيبرس في العصر المملوكي.',
                 'footer-research': 'البحث',
@@ -1334,6 +1545,10 @@
                 'nav-content': 'Content',
                 'nav-sources': 'Sources',
                 'nav-conclusions': 'Conclusions',
+                'nav-monograph': '📚 Complete Study ▼',
+                'nav-mono1': 'Part 1: Historical Context',
+                'nav-mono2': 'Part 2: Documented Dialogues',
+                'nav-mono3': 'Part 3: Source Analysis',
                 'hero-title': 'Dialogues Between Imam al-Nawawi and Sultan al-Zahir Baibars',
                 'hero-subtitle': 'A Comprehensive Documented Study of Historical Interaction Between a Scholar and a Warrior in the Mamluk Era',
                 'btn-read': 'Read the Study',
@@ -1464,9 +1679,25 @@
                 'concl-kp3-text': 'The lessons learned remain relevant and applicable to modern governmental relations',
                 'concl-kp4': '✨ Immortality',
                 'concl-kp4-text': 'History remembers moral courage and steadfast principles more than military victories',
+                'sec-monograph': '📚 The Complete & Documented Study',
+                'mono-intro-text': 'A comprehensive and fully documented academic study (25,000 words) has been created in three integrated parts, containing:',
+                'mono-part1-title': 'Part 1',
+                'mono-part1-subtitle': 'Historical Context & Methodology',
+                'mono-part1-text': 'Comprehensive introduction, historical context, biographies of Imam al-Nawawi and Sultan Baibars, Damascus as a global center of knowledge, and reliable sources.',
+                'mono-part1-meta': '⏱️ Reading time: 30-45 minutes | 📄 Approximately 7,500 words',
+                'mono-part2-title': 'Part 2',
+                'mono-part2-subtitle': 'Documented Dialogues & Correspondence',
+                'mono-part2-text': 'First and second events in detail, letters and dialogues, jurisprudential and legal analysis, consequences and lessons learned.',
+                'mono-part2-meta': '⏱️ Reading time: 45-60 minutes | 📄 Approximately 10,000 words',
+                'mono-part3-title': 'Part 3',
+                'mono-part3-subtitle': 'Source Analysis & Bibliography',
+                'mono-part3-text': 'Critique of primary and secondary sources, evaluation of different narratives, complete bibliography, additional research guide and recommended libraries.',
+                'mono-part3-meta': '⏱️ Reading time: 30-40 minutes | 📄 Approximately 8,000 words',
+                'mono-total-text': 'Total: 25,000+ words | Total reading time: 2-3 hours',
                 'cta-title': 'Want to Learn More?',
                 'cta-text': 'We have created a comprehensive and fully documented study (25,000 words) containing in-depth analysis, reliable sources, and links for further research.',
-                'cta-btn': 'Learn About Sources',
+                'cta-btn': 'Read the Complete Study',
+                'cta-btn-sources': 'Learn About Sources',
                 'footer-about': 'About the Study',
                 'footer-about-text': 'A comprehensive documented academic study on the historical interaction between Imam al-Nawawi and Sultan al-Zahir Baibars in the Mamluk era.',
                 'footer-research': 'Research',
