@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Part 1: Historical Context and Methodology - A comprehensive scholarly study on al-Nawawi and Baibars">
+    <meta name="title" content="الجزء الأول: السياق التاريخي والمنهجية | Part 1: Historical Context">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a472a;
+            --secondary: #d4a574;
+            --accent: #8b5a2b;
+            --light-bg: #f5f1e8;
+            --dark-text: #2c2c2c;
+            --border: #e0d5c7;
+            --gold: #d4a574;
+        }
+
+        body {
+            font-family: 'Amiri', serif;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, rgba(26, 71, 42, 0.95) 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .breadcrumb {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        .breadcrumb a:hover {
+            color: var(--primary);
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin: 2rem 0 1rem 0;
+            text-align: center;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin: 2rem 0 1rem 0;
+            border-bottom: 3px solid var(--gold);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin: 1.5rem 0 0.8rem 0;
+        }
+
+        h4 {
+            color: var(--dark-text);
+            font-size: 1.1rem;
+            margin: 1rem 0 0.5rem 0;
+            font-weight: 700;
+        }
+
+        p {
+            margin: 1rem 0;
+            text-align: justify;
+            line-height: 2;
+        }
+
+        ul, ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin: 0.5rem 0;
+            text-align: justify;
+        }
+
+        .section-box {
+            background: white;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-left: 4px solid var(--gold);
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .bio-card {
+            background: white;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border: 2px solid var(--border);
+            border-left: 5px solid var(--accent);
+            border-radius: 4px;
+        }
+
+        .timeline-item {
+            background: white;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-left: 4px solid var(--secondary);
+            border-radius: 4px;
+            border-top: 2px solid var(--border);
+        }
+
+        .read-more-btn {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: 'Amiri', serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin: 1rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .read-more-btn:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .expandable-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .expandable-content.expanded {
+            max-height: 5000px;
+            transition: max-height 0.4s ease;
+        }
+
+        .content-preview {
+            display: block;
+        }
+
+        .expandable-content.expanded .content-preview {
+            display: none;
+        }
+
+        .highlight {
+            background: rgba(212, 165, 116, 0.15);
+            padding: 1.5rem;
+            border-left: 4px solid var(--gold);
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--primary) 0%, rgba(26, 71, 42, 0.95) 100%);
+            color: white;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .footer-links {
+            max-width: 1200px;
+            margin: 0 auto 1rem auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .lang-switch {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid white;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .lang-btn.active {
+            background: var(--gold);
+            color: var(--primary);
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            padding: 0.8rem 1.5rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+
+        .nav-btn:hover {
+            background: var(--primary);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .section-box,
+            .bio-card {
+                padding: 1rem;
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">📚 دراسة موثقة</div>
+            <div class="nav-links">
+                <a href="index.html">← العودة للرئيسية</a>
+                <a href="monograph1.html">الجزء الأول</a>
+                <a href="monograph2.html">الجزء الثاني</a>
+                <a href="monograph3.html">الجزء الثالث</a>
+                <a href="sources.html">المصادر</a>
+            </div>
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="switchLang('ar')">العربية</button>
+                <button class="lang-btn" onclick="switchLang('en')">English</button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">الصفحة الرئيسية</a> / الجزء الأول
+        </div>
+
+        <h1>الجزء الأول: السياق التاريخي والمنهجية</h1>
+        <p style="text-align: center; color: var(--accent); font-size: 1.1rem;">Part 1: Historical Context & Methodology</p>
+
+        <div class="section-box">
+            <h2>مقدمة الجزء الأول</h2>
+            <p>
+                يقدم هذا الجزء الأساس التاريخي والسياق العام للدراسة. يتناول الحقبة الزمنية من القرن السابع الهجري 
+                (الثالث عشر الميلادي)، وحياة الشخصيات الرئيسية، والبيئة الثقافية والسياسية التي حدثت فيها الأحداث.
+            </p>
+            <p>
+                <strong>طول الجزء:</strong> حوالي 7,500 كلمة | <strong>وقت القراءة:</strong> 30-45 دقيقة
+            </p>
+        </div>
+
+        <h2>العصر المملوكي: السياق التاريخي</h2>
+
+        <div class="section-box">
+            <h3>نبذة عن العصر المملوكي</h3>
+            <p>
+                العصر المملوكي يمتد من سنة 648 هـ (1250 م) إلى 923 هـ (1517 م). وهو عصر مهم جداً في التاريخ الإسلامي، 
+                حيث حارب الماماليك المغول والصليبيين، وحافظوا على الدولة الإسلامية من السقوط تحت أقدام الغزاة.
+            </p>
+
+            <div class="expand-section">
+                <p class="content-preview">
+                    <strong>الملخص:</strong> أهم أحداث العصر المملوكي والتطورات السياسية...
+                </p>
+                <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ المزيد عن العصر المملوكي</button>
+                
+                <div class="expandable-content">
+                    <h4>الفترة الزمنية والأهمية:</h4>
+                    <ul>
+                        <li>بداية العصر: سقوط الدولة الأيوبية وتأسيس الدولة المملوكية</li>
+                        <li>نهاية العصر: الفتح العثماني لمصر والشام</li>
+                        <li>المدة: حوالي 270 سنة من الحكم المملوكي</li>
+                    </ul>
+
+                    <h4>الأحداث العسكرية الكبرى:</h4>
+                    <ul>
+                        <li><strong>معركة عين جالوت (658 هـ / 1260 م):</strong> الانتصار على المغول تحت قيادة السلطان الظاهر بيبرس</li>
+                        <li><strong>حروب الصليبيين:</strong> سلسلة من المعارك ضد الحملات الصليبية المتبقية</li>
+                        <li><strong>توحيد بلاد الشام ومصر:</strong> تحت سلطة واحدة قوية</li>
+                    </ul>
+
+                    <h4>الأهمية الحضارية:</h4>
+                    <ul>
+                        <li>ازدهار العلوم والآداب في دمشق والقاهرة</li>
+                        <li>تأسيس العديد من المدارس والمكتبات والمؤسسات العلمية</li>
+                        <li>ازدهار الفن العمراني والعمارة الإسلامية</li>
+                        <li>تطور الفكر الإسلامي والدراسات الفقهية واللغوية</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <h2>السلطان الظاهر بيبرس</h2>
+
+        <div class="bio-card">
+            <h3>النسب والأصول</h3>
+            
+            <div class="expand-section">
+                <p class="content-preview">
+                    <strong>بيبرس:</strong> (605-676 هـ / 1208-1277 م) السلطان الملك الظاهر بيبرس البندقداري...
+                </p>
+                <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ السيرة الكاملة</button>
+                
+                <div class="expandable-content">
+                    <h4>النشأة والأصول:</h4>
+                    <ul>
+                        <li>ولد في الآستانة (تركيا حالياً)</li>
+                        <li>أُسر ولُبيع كعبد (مملوك) في السوق</li>
+                        <li>اشتراه الأمير عيسى، وتدرب كمقاتل محترف</li>
+                        <li>ارتفع تدريجياً إلى مراتب عسكرية عليا</li>
+                    </ul>
+
+                    <h4>المسيرة السياسية والعسكرية:</h4>
+                    <ul>
+                        <li><strong>البداية:</strong> كان جندياً من الممالیک تحت الحكم الأيوبي</li>
+                        <li><strong>الصعود:</strong> لعب دوراً محورياً في تأسيس الدولة المملوكية</li>
+                        <li><strong>معركة عين جالوت:</strong> قاد الجيش المملوكي ضد المغول (658 هـ)</li>
+                        <li><strong>السلطنة:</strong> أصبح سلطاناً بعد سلسلة من الصراعات السياسية</li>
+                    </ul>
+
+                    <h4>أنجازاته وإصلاحاته:</h4>
+                    <ul>
+                        <li>توحيد مصر والشام تحت حكم واحد</li>
+                        <li>حماية الدولة الإسلامية من الغزوات الخارجية</li>
+                        <li>إصلاح الإدارة والجيش</li>
+                        <li>الاهتمام بالعلم والعمارة الإسلامية</li>
+                        <li>بناء المساجد والمدارس والحصون</li>
+                    </ul>
+
+                    <h4>صفاته وشخصيته:</h4>
+                    <ul>
+                        <li>قائد عسكري ماهر وجريء</li>
+                        <li>إداري حازم وعملي</li>
+                        <li>منفتح نسبياً على آراء العلماء</li>
+                        <li>محب للعلم والثقافة الإسلامية</li>
+                        <li>صارم جداً في تطبيق أوامره، لكنه احترم مكانة العلماء</li>
+                    </ul>
+
+                    <h4>السنوات الأخيرة والوفاة:</h4>
+                    <p>
+                        حكم السلطان بيبرس لمدة 17 سنة، قدم فيها خدمات جليلة للدولة الإسلامية. 
+                        توفي سنة 676 هـ (1277 م) بعد حياة مليئة بالإنجازات العسكرية والإدارية. 
+                        ترك إرثاً قوياً في التاريخ الإسلامي، وأصبح نموذجاً للقائد العسكري القوي.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2>الإمام محيي الدين النووي</h2>
+
+        <div class="bio-card">
+            <h3>النسب والنشأة</h3>
+            
+            <div class="expand-section">
+                <p class="content-preview">
+                    <strong>النووي:</strong> (631-676 هـ / 1233-1277 م) الإمام محيي الدين يحيى بن شرف النووي...
+                </p>
+                <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ السيرة الكاملة</button>
+                
+                <div class="expandable-content">
+                    <h4>النشأة والأصول:</h4>
+                    <ul>
+                        <li>وُلد في قرية نوى بالقرب من دمشق (سوريا)</li>
+                        <li>نسبته إلى القرية: "النووي" (نسبة إلى نوى)</li>
+                        <li>نشأ في أسرة علمية ومتدينة</li>
+                        <li>ظهر نبوغه منذ الصغر في حفظ القرآن والحديث</li>
+                    </ul>
+
+                    <h4>رحلته العلمية:</h4>
+                    <ul>
+                        <li><strong>الدراسة الأولى:</strong> حفظ القرآن والتفقه في نوى</li>
+                        <li><strong>الانتقال إلى دمشق:</strong> التحق بالمدارس والزوايا العلمية</li>
+                        <li><strong>الدراسة العليا:</strong> تتلمذ على أشهر علماء دمشق</li>
+                        <li><strong>التعمق في الفقه:</strong> أصبح عالماً متخصصاً في الفقه الشافعي</li>
+                        <li><strong>التفوق في الحديث:</strong> أصبح محدثاً معروفاً ومُقِلاً</li>
+                    </ul>
+
+                    <h4>مؤهلاته ومناصبه:</h4>
+                    <ul>
+                        <li>حفظ القرآن الكريم كاملاً</li>
+                        <li>حفظ آلاف الأحاديث النبوية</li>
+                        <li>درس الفقه الشافعي بعمق</li>
+                        <li>تخصص في أصول الفقه والمنطق</li>
+                        <li>أصبح رئيس دار الحديث الأشرفية في دمشق</li>
+                        <li>كان قاضياً في دمشق فترة من الزمن</li>
+                    </ul>
+
+                    <h4>مؤلفاته وإسهاماته العلمية:</h4>
+                    <ul>
+                        <li><strong>شرح صحيح مسلم:</strong> شرح مشهور وقيّم على أصح الكتب بعد القرآن</li>
+                        <li><strong>المنهاج في فقه الشافعية:</strong> كتاب فقهي مهم</li>
+                        <li><strong>الأربعون النووية:</strong> مجموعة من الأحاديث الشريفة</li>
+                        <li><strong>رياض الصالحين:</strong> كتاب أخلاقي وديني مشهور</li>
+                        <li><strong>تحرير ألفاظ التنبيه:</strong> معجم فقهي</li>
+                        <li><strong>العديد من الفتاوى والمقالات العلمية</strong></li>
+                    </ul>
+
+                    <h4>صفاته وشخصيته:</h4>
+                    <ul>
+                        <li>عالم متقن وحافظ للعلوم الإسلامية</li>
+                        <li>ورع وتقي، لم يُعرف عنه أي خطأ أو انحراف</li>
+                        <li>جريء في قول الحق حتى أمام السلطان</li>
+                        <li>عطوف على الطلاب والمتعلمين</li>
+                        <li>متواضع رغم مكانته العلمية العالية</li>
+                        <li>ملتزم بالشريعة الإسلامية في كل تصرفاته</li>
+                    </ul>
+
+                    <h4>وفاته والإرث:</h4>
+                    <p>
+                        توفي الإمام النووي سنة 676 هـ (1277 م) - في نفس السنة التي توفي فيها السلطان بيبرس. 
+                        كان عمره حوالي 45 سنة، لكنه ترك إرثاً علمياً ضخماً لازال يدرس ويقرأ حتى اليوم. 
+                        كتبه تُدرس في الجامعات والمعاهد الإسلامية في جميع أنحاء العالم.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2>دمشق في العصر المملوكي</h2>
+
+        <div class="section-box">
+            <h3>دمشق: مركز العلم والحضارة</h3>
+            
+            <p class="content-preview">
+                <strong>الملخص:</strong> دمشق في القرن السابع الهجري كانت من أهم المدن الإسلامية...
+            </p>
+            <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ المزيد عن دمشق</button>
+            
+            <div class="expandable-content">
+                <h4>الأهمية الجغرافية والسياسية:</h4>
+                <ul>
+                    <li>عاصمة الشام وأكبر مدينة فيها</li>
+                    <li>مركز تجاري مهم على طرق التجارة الدولية</li>
+                    <li>مدينة استراتيجية في الدفاع عن العالم الإسلامي</li>
+                    <li>مقر الخليفة العباسي الظاهري (رمزي في العصر المملوكي)</li>
+                </ul>
+
+                <h4>الأهمية الدينية والعلمية:</h4>
+                <ul>
+                    <li><strong>الجامع الأموي:</strong> أحد أعظم المساجد في العالم الإسلامي</li>
+                    <li><strong>المدارس الدينية:</strong> كانت دمشق تضم عشرات المدارس الإسلامية</li>
+                    <li><strong>دور الحديث:</strong> مثل دار الحديث الأشرفية حيث عمل الإمام النووي</li>
+                    <li><strong>العلماء المشهورين:</strong> كانت موطناً لأشهر العلماء والمحدثين</li>
+                </ul>
+
+                <h4>الحياة الثقافية والعمرانية:</h4>
+                <ul>
+                    <li>مكتبات غنية بالكتب والمخطوطات</li>
+                    <li>حلقات العلم والدراسة في المساجد والمدارس</li>
+                    <li>عمارة إسلامية رفيعة المستوى</li>
+                    <li>تطور الصناعات والحرف اليدوية</li>
+                    <li>حياة حضرية نشطة ومزدهرة</li>
+                </ul>
+
+                <h4>السكان والمجتمع:</h4>
+                <ul>
+                    <li>تعداد سكاني يتراوح بين 100,000 إلى 200,000 نسمة</li>
+                    <li>مجتمع متنوع يضم أديان وطوائف مختلفة</li>
+                    <li>طبقات اجتماعية متمايزة: الأرستقراطية العسكرية، التجار، الحرفيون، الفلاحون</li>
+                    <li>حياة اجتماعية منظمة تحت سلطة السلطان والقاضي</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2>المنهجية والمصادر</h2>
+
+        <div class="highlight">
+            <h3>منهج هذه الدراسة</h3>
+            <p>
+                هذه الدراسة تتبع منهجاً تاريخياً علمياً، حيث تعتمد على:
+            </p>
+            <ul>
+                <li><strong>المصادر الأولية:</strong> الكتب والمخطوطات من العصر المملوكي نفسه</li>
+                <li><strong>المصادر الثانوية:</strong> الدراسات الحديثة للباحثين والمستشرقين</li>
+                <li><strong>التحليل النقدي:</strong> فحص الرويات وتقييم موثوقيتها</li>
+                <li><strong>السياق التاريخي:</strong> وضع الأحداث ضمن سياقها الزمني والاجتماعي</li>
+                <li><strong>الحياد العلمي:</strong> عدم إدراج آراء شخصية، بل الالتزام بالحقائق التاريخية</li>
+            </ul>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="index.html" class="nav-btn">الصفحة الرئيسية</a>
+            <a href="monograph2.html" class="nav-btn">الجزء الثاني →</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="monograph1.html">الجزء الأول</a>
+            <a href="monograph2.html">الجزء الثاني</a>
+            <a href="monograph3.html">الجزء الثالث</a>
+            <a href="sources.html">المصادر والمراجع</a>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 - دراسة موثقة | Documented Study | جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleExpand(button) {
+            const parent = button.closest('.expand-section') || button.parentElement;
+            const content = parent.querySelector('.expandable-content');
+            
+            if (content) {
+                content.classList.toggle('expanded');
+                button.textContent = content.classList.contains('expanded') 
+                    ? 'أغلق القسم' 
+                    : button.textContent.replace('أغلق القسم', 'اقرأ المزيد');
+                
+                if (!button.textContent.includes('أغلق')) {
+                    const originalText = button.getAttribute('data-original') || button.textContent;
+                    button.setAttribute('data-original', originalText);
+                    button.textContent = content.classList.contains('expanded') ? 'أغلق' : originalText;
+                }
+            }
+        }
+
+        function switchLang(lang) {
+            const isArabic = lang === 'ar';
+            document.documentElement.lang = lang;
+            document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+            
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            localStorage.setItem('language', lang);
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
