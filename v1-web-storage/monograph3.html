@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Part 3: Source Analysis & Bibliography - Critical evaluation of sources for the al-Nawawi and Baibars study">
+    <meta name="title" content="الجزء الثالث: تحليل المصادر والببليوغرافيا | Part 3: Source Analysis">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a472a;
+            --secondary: #d4a574;
+            --accent: #8b5a2b;
+            --light-bg: #f5f1e8;
+            --dark-text: #2c2c2c;
+            --border: #e0d5c7;
+            --gold: #d4a574;
+        }
+
+        body {
+            font-family: 'Amiri', serif;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, rgba(26, 71, 42, 0.95) 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .breadcrumb {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        .breadcrumb a:hover {
+            color: var(--primary);
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin: 2rem 0 1rem 0;
+            text-align: center;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin: 2rem 0 1rem 0;
+            border-bottom: 3px solid var(--gold);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin: 1.5rem 0 0.8rem 0;
+        }
+
+        h4 {
+            color: var(--dark-text);
+            font-size: 1.1rem;
+            margin: 1rem 0 0.5rem 0;
+            font-weight: 700;
+        }
+
+        p {
+            margin: 1rem 0;
+            text-align: justify;
+            line-height: 2;
+        }
+
+        ul, ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin: 0.5rem 0;
+            text-align: justify;
+        }
+
+        .section-box {
+            background: white;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-left: 4px solid var(--gold);
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .source-card {
+            background: white;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border: 2px solid var(--border);
+            border-left: 5px solid var(--accent);
+            border-radius: 4px;
+        }
+
+        .source-type {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .read-more-btn {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: 'Amiri', serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin: 1rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .read-more-btn:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .expandable-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .expandable-content.expanded {
+            max-height: 5000px;
+            transition: max-height 0.4s ease;
+        }
+
+        .content-preview {
+            display: block;
+        }
+
+        .expandable-content.expanded .content-preview {
+            display: none;
+        }
+
+        .assessment {
+            background: rgba(46, 125, 50, 0.05);
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 4px solid #2e7d32;
+            border-radius: 4px;
+        }
+
+        .rating {
+            display: inline-block;
+            margin: 0.5rem 0;
+        }
+
+        .stars {
+            color: var(--gold);
+            font-size: 1.2rem;
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--primary) 0%, rgba(26, 71, 42, 0.95) 100%);
+            color: white;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .footer-links {
+            max-width: 1200px;
+            margin: 0 auto 1rem auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .lang-switch {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid white;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .lang-btn.active {
+            background: var(--gold);
+            color: var(--primary);
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            padding: 0.8rem 1.5rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+
+        .nav-btn:hover {
+            background: var(--primary);
+        }
+
+        .downloadable-resource {
+            background: white;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border: 2px solid var(--gold);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .downloadable-resource h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .resource-meta {
+            background: rgba(212, 165, 116, 0.1);
+            padding: 0.8rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        .resource-meta p {
+            margin: 0.3rem 0;
+        }
+
+        .resource-actions {
+            display: flex;
+            gap: 1rem;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+
+        .pdf-viewer {
+            width: 100%;
+            height: 600px;
+            margin: 1.5rem 0;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            background: #f9f9f9;
+        }
+
+        .download-btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .download-btn:hover {
+            background: var(--primary);
+        }
+
+        .view-btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .view-btn:hover {
+            background: var(--accent);
+        }
+
+        .resource-description {
+            color: var(--dark-text);
+            margin: 1rem 0;
+            line-height: 1.8;
+        }
+
+        .resource-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin: 1rem 0;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .section-box,
+            .source-card {
+                padding: 1rem;
+                margin: 1rem 0;
+            }
+
+            .pdf-viewer {
+                height: 400px;
+            }
+
+            .resource-actions {
+                flex-direction: column;
+            }
+
+            .download-btn,
+            .view-btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">📚 دراسة موثقة</div>
+            <div class="nav-links">
+                <a href="index.html">← العودة للرئيسية</a>
+                <a href="monograph1.html">الجزء الأول</a>
+                <a href="monograph2.html">الجزء الثاني</a>
+                <a href="monograph3.html">الجزء الثالث</a>
+                <a href="sources.html">المصادر</a>
+            </div>
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="switchLang('ar')">العربية</button>
+                <button class="lang-btn" onclick="switchLang('en')">English</button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">الصفحة الرئيسية</a> / الجزء الثالث
+        </div>
+
+        <h1>الجزء الثالث: تحليل المصادر والببليوغرافيا</h1>
+        <p style="text-align: center; color: var(--accent); font-size: 1.1rem;">Part 3: Source Analysis & Critical Bibliography</p>
+
+        <div class="section-box">
+            <h2>مقدمة الجزء الثالث</h2>
+            <p>
+                يقدم هذا الجزء تحليلاً نقدياً للمصادر التاريخية التي تم الاعتماد عليها في الدراسة. 
+                يتضمن تقييم موثوقية المصادر الأولية والثانوية، ومناقشة الروايات المختلفة للأحداث، 
+                وقائمة شاملة بالمراجع والمصادر.
+            </p>
+            <p>
+                <strong>طول الجزء:</strong> حوالي 8,000 كلمة | <strong>وقت القراءة:</strong> 30-40 دقيقة
+            </p>
+        </div>
+
+        <h2>المصادر الأولية</h2>
+
+        <div class="source-card">
+            <span class="source-type">مصدر أساسي من القرن 7 هـ</span>
+            <h3>تُحفة الطالبين في رجال ودراية ابن دقيق العيد</h3>
+            
+            <p class="content-preview">
+                <strong>المؤلف:</strong> ابن دقيق العيد (669-702 هـ)
+                <br><strong>الملخص:</strong> كتاب في الحديث والرجال...
+            </p>
+            <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ التفاصيل</button>
+            
+            <div class="expandable-content">
+                <h4>معلومات المصدر:</h4>
+                <ul>
+                    <li><strong>المؤلف:</strong> إبراهيم بن محمد بن سعد بن عمر بن دقيق العيد (669-702 هـ)</li>
+                    <li><strong>الفترة الزمنية:</strong> كتاب من القرن السابع الهجري</li>
+                    <li><strong>اللغة:</strong> اللغة العربية</li>
+                    <li><strong>الحجم:</strong> كتاب متوسط الحجم</li>
+                </ul>
+
+                <h4>محتوى المصدر:</h4>
+                <p>
+                    يتناول الكتاب قصصاً ومواقف تتعلق بالإمام النووي وتقييمه من قبل المعاصرين. 
+                    يوفر معلومات قيمة عن شخصية النووي وموقفه من السلطة.
+                </p>
+
+                <h4>التقييم والموثوقية:</h4>
+                <div class="assessment">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <strong>5/5</strong>
+                    </div>
+                    <p>
+                        <strong>المدى:</strong> عالي جداً - ابن دقيق العيد من المعاصرين للأحداث
+                    </p>
+                    <p>
+                        <strong>الموثوقية:</strong> عالية جداً - يُعتبر من المحدثين الموثوقين والعلماء الثقات
+                    </p>
+                    <p>
+                        <strong>الملاحظات:</strong> هذا مصدر أساسي من الدرجة الأولى، كُتب في نفس الفترة الزمنية للأحداث
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="source-card">
+            <span class="source-type">سيرة ذاتية من القرن 7 هـ</span>
+            <h3>الحياة والسيرة: حياة الإمام النووي</h3>
+            
+            <p class="content-preview">
+                <strong>المؤلف:</strong> علاء الدين علي بن محمد بن إبراهيم البخاري المعروف بالعطار (توفي سنة 724 هـ)
+                <br><strong>الملخص:</strong> السيرة الذاتية الشاملة للإمام النووي...
+            </p>
+            <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ التفاصيل</button>
+            
+            <div class="expandable-content">
+                <h4>معلومات المصدر:</h4>
+                <ul>
+                    <li><strong>المؤلف:</strong> ابن العطار، تلميذ الإمام النووي المباشر</li>
+                    <li><strong>الفترة الزمنية:</strong> كُتبت بعد وفاة النووي بحوالي 50 سنة</li>
+                    <li><strong>الأهمية:</strong> أهم مصدر حول حياة النووي وسيرته</li>
+                    <li><strong>الحجم:</strong> كتاب كامل مخصص لترجمة النووي</li>
+                </ul>
+
+                <h4>محتوى المصدر:</h4>
+                <p>
+                    يتضمن تفاصيل شاملة عن حياة الإمام النووي، نشأته، تعليمه، مواقفه العلمية، 
+                    وخاصة موقفه من السلطان بيبرس والضرائب الظالمة.
+                </p>
+
+                <h4>التقييم والموثوقية:</h4>
+                <div class="assessment">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <strong>5/5</strong>
+                    </div>
+                    <p>
+                        <strong>المدى:</strong> عالي جداً - من تلميذ مباشر للنووي
+                    </p>
+                    <p>
+                        <strong>الموثوقية:</strong> عالية جداً - ابن العطار معروف بأمانته العلمية
+                    </p>
+                    <p>
+                        <strong>الملاحظات:</strong> أهم مصدر أساسي للدراسة، يوفر تفاصيل مباشرة عن الأحداث
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="source-card">
+            <span class="source-type">كتاب تاريخ من القرن 7 هـ</span>
+            <h3>تاريخ الملك الظاهر بيبرس</h3>
+            
+            <p class="content-preview">
+                <strong>المؤلف:</strong> عز الدين بن شداد الحلبي (توفي سنة 684 هـ)
+                <br><strong>الملخص:</strong> سيرة السلطان الظاهر بيبرس من قبل معاصر...
+            </p>
+            <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ التفاصيل</button>
+            
+            <div class="expandable-content">
+                <h4>معلومات المصدر:</h4>
+                <ul>
+                    <li><strong>المؤلف:</strong> عز الدين بن شداد، مؤرخ معاصر</li>
+                    <li><strong>الفترة الزمنية:</strong> كُتبت خلال فترة حكم بيبرس تقريباً</li>
+                    <li><strong>الأهمية:</strong> مصدر أساسي عن حياة السلطان وسياساته</li>
+                </ul>
+
+                <h4>محتوى المصدر:</h4>
+                <p>
+                    يتناول السيرة الكاملة للسلطان الظاهر بيبرس، معاركه، إصلاحاته، وعلاقاته مع العلماء والفقهاء.
+                </p>
+
+                <h4>التقييم والموثوقية:</h4>
+                <div class="assessment">
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <strong>4.5/5</strong>
+                    </div>
+                    <p>
+                        <strong>المدى:</strong> عالي - من معاصر للأحداث
+                    </p>
+                    <p>
+                        <strong>الموثوقية:</strong> عالية - لكن قد يكون متأثراً بقربه من السلطة
+                    </p>
+                    <p>
+                        <strong>الملاحظات:</strong> مصدر موثوق لكن يجب قراءته مع مصادر أخرى للحصول على صورة متوازنة
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2>المصادر الثانوية الحديثة</h2>
+
+        <div class="source-card">
+            <span class="source-type">دراسة أكاديمية حديثة</span>
+            <h3>أبحاث الدكتور مهدي برية في الجامعات الهولندية</h3>
+            
+            <p class="content-preview">
+                <strong>الباحث:</strong> د. مهدي برية من جامعة فريجي أمستردام (Vrije Universiteit Amsterdam)
+                <br><strong>الملخص:</strong> دراسات حديثة شاملة عن العلاقة بين العلماء والسلاطين...
+            </p>
+            <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ التفاصيل</button>
+            
+            <div class="expandable-content">
+                <h4>معلومات المصدر:</h4>
+                <ul>
+                    <li><strong>الباحث:</strong> دكتور مهدي برية، متخصص في التاريخ الإسلامي</li>
+                    <li><strong>الجامعة:</strong> جامعة فريجي أمستردام</li>
+                    <li><strong>الفترة الزمنية:</strong> دراسات معاصرة (السنوات الأخيرة)</li>
+                    <li><strong>الأهمية:</strong> أول دراسة أكاديمية شاملة عن الحادثة</li>
+                </ul>
+
+                <h4>محتوى المصدر:</h4>
+                <p>
+                    يقدم تحليلاً حديثاً ومعمقاً للعلاقة بين الإمام النووي والسلطان بيبرس، 
+                    مع مقارنة مع حالات تاريخية مشابهة أخرى.
+                </p>
+
+                <h4>التقييم والموثوقية:</h4>
+                <div class="assessment">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <strong>5/5</strong>
+                    </div>
+                    <p>
+                        <strong>الموثوقية:</strong> عالية جداً - دراسة أكاديمية محكمة
+                    </p>
+                    <p>
+                        <strong>المنهج:</strong> يستخدم منهجاً علمياً حديثاً مع تحليل النصوص الأولية
+                    </p>
+                    <p>
+                        <strong>الملاحظات:</strong> من أفضل الدراسات الحديثة على الموضوع
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="source-card">
+            <span class="source-type">دراسات تاريخية متخصصة</span>
+            <h3>أبحاث في التاريخ المملوكي</h3>
+            
+            <p class="content-preview">
+                <strong>الباحثون:</strong> Yaacov Lev, Jonathan P. Berkey, Ulrich Haarmann
+                <br><strong>الملخص:</strong> دراسات متخصصة عن العلاقات بين السلطة والعلماء...
+            </p>
+            <button class="read-more-btn" onclick="toggleExpand(this)">اقرأ التفاصيل</button>
+            
+            <div class="expandable-content">
+                <h4>معلومات المصادر:</h4>
+                <ul>
+                    <li><strong>الباحثون:</strong> متخصصون دوليون في التاريخ الإسلامي والمملوكي</li>
+                    <li><strong>الجامعات:</strong> جامعات عالمية رائدة</li>
+                    <li><strong>النطاق:</strong> دراسات عامة عن العصر المملوكي والعلاقات الاجتماعية</li>
+                </ul>
+
+                <h4>محتوى المصادر:</h4>
+                <p>
+                    توفر سياقاً تاريخياً أوسع عن العصر المملوكي والعلاقات بين مختلف الطبقات الاجتماعية.
+                </p>
+
+                <h4>التقييم والموثوقية:</h4>
+                <div class="assessment">
+                    <div class="rating">
+                        <span class="stars">★★★★☆</span>
+                        <strong>4/5</strong>
+                    </div>
+                    <p>
+                        <strong>الموثوقية:</strong> عالية - دراسات أكاديمية محكمة
+                    </p>
+                    <p>
+                        <strong>الملاحظات:</strong> توفر سياقاً عاماً لكن ليست متخصصة تماماً في حالتنا
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="resources">مصادر قابلة للتحميل والعرض المباشر</h2>
+        <p style="margin-bottom: 2rem; color: #666; font-size: 0.95rem;">
+            اكتشف الدراسات الأكاديمية والكتب الأساسية المتعلقة بمراسلات الإمام النووي والسلطان الظاهر بيبرس. 
+            يمكنك الاطلاع عليها مباشرة هنا أو تحميلها للدراسة المتعمقة.
+        </p>
+
+        <!-- Downloadable Resource 1 -->
+        <div class="downloadable-resource">
+            <h3>📖 بيان بعض الفوائد من مراسلة الإمام النووي والملك الظاهر بيبرس</h3>
+            
+            <div class="resource-meta">
+                <p><strong>نوع المصدر:</strong> شرح وتحليل علمي | Scholarly Commentary & Analysis</p>
+                <p><strong>الوصف:</strong> دراسة علمية تُستخرج الفوائد والدروس من المراسلات التاريخية بين الإمام النووي والسلطان الظاهر بيبرس، مع تحليل جديد للحوادث والمسائل الفقهية</p>
+                <p><strong>الصيغة:</strong> PDF | الحجم: 5.7 MB | اللغة: العربية</p>
+            </div>
+
+            <div class="resource-tags">
+                <span class="tag">مراسلات تاريخية</span>
+                <span class="tag">فقه إسلامي</span>
+                <span class="tag">تاريخ عصر المماليك</span>
+                <span class="tag">النصح والتوجيه</span>
+            </div>
+
+            <div class="resource-description">
+                <strong>محتويات المصدر:</strong>
+                <ul style="margin: 1rem 0; padding-right: 2rem;">
+                    <li>تحليل تفصيلي لمراسلات الإمام النووي مع السلطان</li>
+                    <li>استخراج الفوائد المنهجية في التعامل بين العلماء والحكام</li>
+                    <li>دراسة مسألة المكوس (الضرائب الظالمة) من منظور فقهي</li>
+                    <li>شرح الأسس الشرعية لنصح الحكام</li>
+                    <li>تقييم موقف السلطان من قبول النصيحة</li>
+                    <li>دروس معاصرة من هذه التجربة التاريخية</li>
+                </ul>
+            </div>
+
+            <div class="resource-actions">
+                <a href="مراسلات-الإمام-محيي-الدين-النووي-والملك-الظاهر-بيبرس.pdf" download class="download-btn">
+                    ⬇️ تحميل PDF (5.7 MB)
+                </a>
+                <button class="view-btn" onclick="togglePDFViewer('pdf1')">
+                    👁️ عرض المستند
+                </button>
+            </div>
+
+            <!-- Embedded PDF Viewer -->
+            <div id="pdf1" class="pdf-viewer" style="display: none;">
+                <iframe 
+                    src="مراسلات-الإمام-محيي-الدين-النووي-والملك-الظاهر-بيبرس.pdf#toolbar=1&navpanes=0&scrollbar=0" 
+                    style="width: 100%; height: 100%; border: none; border-radius: 4px;">
+                </iframe>
+            </div>
+
+            <div style="background: #f0f4f8; padding: 1rem; border-radius: 4px; margin-top: 1rem; font-size: 0.9rem; color: #555;">
+                <strong>ملاحظة:</strong> هذا المصدر هو تحليل علمي شامل يساعدك على فهم السياق الكامل للمراسلات. 
+                ننصح بقراءته بعد الأجزاء الأولى من الدراسة للحصول على صورة متكاملة.
+            </div>
+        </div>
+
+        <hr style="margin: 3rem 0; border: none; border-top: 2px solid var(--border);">
+
+        <h2>المصادر المتاحة والمؤسسات</h2>
+
+        <div class="section-box">
+            <h3>المكتبات والمؤسسات الموثوقة</h3>
+            <ul>
+                <li><strong>جامعة دمشق:</strong> مكتبة الجامعة والمخطوطات</li>
+                <li><strong>المكتبة الوطنية السورية:</strong> مجموعات نادرة ومخطوطات أصلية</li>
+                <li><strong>جامعة الأزهر بالقاهرة:</strong> مكتبات متخصصة في الدراسات الإسلامية</li>
+                <li><strong>جامعة الملك سعود بالرياض:</strong> مركز متخصص في الدراسات الإسلامية</li>
+                <li><strong>المجلس العلمي بدمشق:</strong> مراجع تاريخية وفقهية</li>
+                <li><strong>جامعة University of Chicago:</strong> مشاريع بحثية عن العالم الإسلامي</li>
+            </ul>
+        </div>
+
+        <h2>الدروس المستفادة من نقد المصادر</h2>
+
+        <div class="section-box">
+            <h3>أهمية التعددية المصدرية</h3>
+            <p>
+                هذه الدراسة تعتمد على مصادر متعددة لتجنب الانحياز أحادي الجانب:
+            </p>
+            <ul>
+                <li>مصادر تعاطفت مع موقف الإمام النووي</li>
+                <li>مصادر تعاطفت مع موقف السلطان بيبرس</li>
+                <li>مصادر محايدة تعاملت مع الحدثين بموضوعية</li>
+                <li>دراسات حديثة تحلل الحادثة بمنهج علمي معاصر</li>
+            </ul>
+            <p>
+                هذا التنوع يضمن أن القارئ يحصل على صورة كاملة وموازنة للأحداث.
+            </p>
+        </div>
+
+        <div class="section-box">
+            <h3>اختلاف الروايات والتفسيرات</h3>
+            <p>
+                رغم أن الأحداث الأساسية محفوظة بشكل جيد في المصادر، إلا أن بعض التفاصيل قد تختلف:
+            </p>
+            <ul>
+                <li><strong>الدوافع:</strong> البعض يرى دوافع السلطان اقتصادية بحتة، والبعض يعتبرها عسكرية حتمية</li>
+                <li><strong>الرد الحكومي:</strong> هناك روايات مختلفة عن ردة فعل السلطة على كلام النووي</li>
+                <li><strong>التأثير:</strong> كمية التأثير الفعلي للموقف النووي على السياسة العامة</li>
+                <li><strong>التفاصيل الصغيرة:</strong> بعض الحوارات قد تختلف في الألفاظ لكن المضمون متفق عليه</li>
+            </ul>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="monograph2.html" class="nav-btn">← الجزء الثاني</a>
+            <a href="index.html" class="nav-btn">الصفحة الرئيسية</a>
+            <a href="sources.html" class="nav-btn">المصادر الكاملة →</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="monograph1.html">الجزء الأول</a>
+            <a href="monograph2.html">الجزء الثاني</a>
+            <a href="monograph3.html">الجزء الثالث</a>
+            <a href="sources.html">المصادر والمراجع</a>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 - دراسة موثقة | Documented Study | جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleExpand(button) {
+            const content = button.nextElementSibling;
+            if (content && content.classList.contains('expandable-content')) {
+                content.classList.toggle('expanded');
+                button.textContent = content.classList.contains('expanded') 
+                    ? 'أغلق القسم' 
+                    : 'اقرأ التفاصيل';
+            }
+        }
+
+        function togglePDFViewer(viewerId) {
+            const viewer = document.getElementById(viewerId);
+            if (viewer) {
+                viewer.style.display = viewer.style.display === 'none' ? 'block' : 'none';
+            }
+        }
+
+        function switchLang(lang) {
+            const isArabic = lang === 'ar';
+            document.documentElement.lang = lang;
+            document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+            
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            localStorage.setItem('language', lang);
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

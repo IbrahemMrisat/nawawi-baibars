@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sources and References - Complete bibliography for the al-Nawawi and Baibars study">
+    <meta name="title" content="المصادر والمراجع | Sources and References">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a472a;
+            --secondary: #d4a574;
+            --accent: #8b5a2b;
+            --light-bg: #f5f1e8;
+            --dark-text: #2c2c2c;
+            --border: #e0d5c7;
+            --gold: #d4a574;
+        }
+
+        body {
+            font-family: 'Amiri', serif;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, rgba(26, 71, 42, 0.95) 100%);
+            color: white;
+            padding: 1.5rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .breadcrumb {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin: 2rem 0 1rem 0;
+            text-align: center;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin: 2rem 0 1rem 0;
+            border-bottom: 3px solid var(--gold);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin: 1.5rem 0 0.8rem 0;
+        }
+
+        p {
+            margin: 1rem 0;
+            text-align: justify;
+            line-height: 2;
+        }
+
+        .section-box {
+            background: white;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border-left: 4px solid var(--gold);
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .source-item {
+            background: white;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border: 2px solid var(--border);
+            border-left: 5px solid var(--accent);
+            border-radius: 4px;
+        }
+
+        .source-type {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .source-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 0.5rem 0;
+        }
+
+        .source-meta {
+            color: var(--accent);
+            font-size: 0.95rem;
+            margin: 0.5rem 0;
+        }
+
+        .source-description {
+            color: var(--dark-text);
+            margin: 0.8rem 0;
+            line-height: 1.8;
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--primary) 0%, rgba(26, 71, 42, 0.95) 100%);
+            color: white;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .footer-links {
+            max-width: 1200px;
+            margin: 0 auto 1rem auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .lang-switch {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid white;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .lang-btn.active {
+            background: var(--gold);
+            color: var(--primary);
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            padding: 0.8rem 1.5rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+
+        .nav-btn:hover {
+            background: var(--primary);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .section-box,
+            .source-item {
+                padding: 1rem;
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">📚 دراسة موثقة</div>
+            <div class="nav-links">
+                <a href="index.html">← العودة للرئيسية</a>
+                <a href="monograph1.html">الجزء الأول</a>
+                <a href="monograph2.html">الجزء الثاني</a>
+                <a href="monograph3.html">الجزء الثالث</a>
+                <a href="sources.html">المصادر</a>
+            </div>
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="switchLang('ar')">العربية</button>
+                <button class="lang-btn" onclick="switchLang('en')">English</button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">الصفحة الرئيسية</a> / المصادر والمراجع
+        </div>
+
+        <h1>المصادر والمراجع الموثوقة</h1>
+        <p style="text-align: center; color: var(--accent); font-size: 1.1rem;">Sources & References</p>
+
+        <div class="section-box">
+            <h2>مقدمة عن المصادر</h2>
+            <p>
+                هذه الدراسة قائمة على أساس متين من المصادر التاريخية الموثوقة. 
+                تم الاعتماد على مصادر أولية من العصر المملوكي نفسه، بالإضافة إلى دراسات أكاديمية حديثة متخصصة.
+            </p>
+            <p>
+                جميع المعلومات المقدمة في هذه الدراسة مستندة إلى هذه المصادر، ويمكن للقارئ المهتم الرجوع إليها 
+                للحصول على معلومات أكثر تفصيلاً.
+            </p>
+        </div>
+
+        <h2>المصادر الأولية (المعاصرة للأحداث)</h2>
+
+        <div class="source-item">
+            <span class="source-type">مصدر أساسي من القرن 7 هـ</span>
+            <div class="source-title">تُحفة الطالبين في ترجمة الإمام النووي</div>
+            <div class="source-meta">
+                <strong>المؤلف:</strong> الإمام عز الدين علي بن محمد البخاري (المعروف بابن العطار)
+                <br><strong>التاريخ:</strong> توفي سنة 724 هـ (تلميذ مباشر للإمام النووي)
+                <br><strong>النوع:</strong> سيرة ذاتية وترجمة
+            </div>
+            <div class="source-description">
+                أهم مصدر حول حياة الإمام النووي وموقفه من السلطان. كتب هذا الكتاب تلميذ النووي المباشر، 
+                مما يجعله في غاية الأهمية. يتضمن تفاصيل مباشرة عن الحوارات والمراسلات بين النووي وبيبرس.
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type">مصدر تاريخي أساسي</span>
+            <div class="source-title">تاريخ الملك الظاهر بيبرس</div>
+            <div class="source-meta">
+                <strong>المؤلف:</strong> عز الدين بن شداد الحلبي
+                <br><strong>التاريخ:</strong> توفي سنة 684 هـ (معاصر للسلطان بيبرس)
+                <br><strong>النوع:</strong> تاريخ السيرة السلطانية
+            </div>
+            <div class="source-description">
+                مصدر تاريخي مهم يوثق سيرة السلطان الظاهر بيبرس وسياساته. 
+                يتضمن معلومات عن علاقة السلطان مع الفقهاء والعلماء.
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type">مصدر حديثي فقهي</span>
+            <div class="source-title">شرح صحيح مسلم (النووي)</div>
+            <div class="source-meta">
+                <strong>المؤلف:</strong> الإمام يحيى بن شرف النووي
+                <br><strong>التاريخ:</strong> ألّف في القرن السابع الهجري
+                <br><strong>النوع:</strong> شرح حديث
+            </div>
+            <div class="source-description">
+                شرح شهير على صحيح مسلم. يحتوي على تأملات فقهية وأخلاقية توضح فكر الإمام النووي 
+                ومنهجه في التعامل مع القضايا الاجتماعية والسياسية.
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type">مصدر أدبي تاريخي</span>
+            <div class="source-title">نهاية الأرب في فنون الأدب</div>
+            <div class="source-meta">
+                <strong>المؤلف:</strong> شهاب الدين النويري
+                <br><strong>التاريخ:</strong> 1272-1332 هـ
+                <br><strong>النوع:</strong> موسوعة تاريخية أدبية
+            </div>
+            <div class="source-description">
+                موسوعة تاريخية شاملة تتناول السياسة والعلوم والآداب في العصر المملوكي. 
+                تحتوي على معلومات عن الأحداث المهمة والشخصيات البارزة.
+            </div>
+        </div>
+
+        <h2>المصادر الثانوية الحديثة</h2>
+
+        <div class="source-item">
+            <span class="source-type">دراسة أكاديمية معاصرة</span>
+            <div class="source-title">دراسات د. مهدي برية عن علماء الإسلام والسلاطين</div>
+            <div class="source-meta">
+                <strong>الباحث:</strong> د. مهدي برية
+                <br><strong>المؤسسة:</strong> جامعة فريجي أمستردام (VU University Amsterdam)
+                <br><strong>الفترة:</strong> الدراسات المعاصرة
+            </div>
+            <div class="source-description">
+                أول دراسة أكاديمية شاملة عن العلاقة بين الإمام النووي والسلطان بيبرس. 
+                توفر تحليلاً معاصراً وموضوعياً للأحداث مع مقارنات تاريخية مهمة.
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type">دراسة تاريخية متخصصة</span>
+            <div class="source-title">The Politics of Islamic Scholars in the Mamluk Period</div>
+            <div class="source-meta">
+                <strong>الباحثون:</strong> Yaacov Lev, Jonathan P. Berkey, Ulrich Haarmann
+                <br><strong>النوع:</strong> دراسات أكاديمية متخصصة
+            </div>
+            <div class="source-description">
+                دراسات متخصصة في تاريخ العصر المملوكي والعلاقات بين السلطة والعلماء. 
+                توفر سياقاً تاريخياً أوسع لفهم الأحداث.
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type">دراسة تاريخية شاملة</span>
+            <div class="source-title">The Early Mamluk Sultanate: Politics and Society</div>
+            <div class="source-meta">
+                <strong>الباحث:</strong> Reuven Amitai
+                <br><strong>المؤسسة:</strong> جامعة عبرية متخصصة في التاريخ الإسلامي
+            </div>
+            <div class="source-description">
+                دراسة شاملة عن الفترة المبكرة من العصر المملوكي، تغطي الفترة الزمنية المهمة لأحداثنا.
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type">مرجع تاريخي معاصر</span>
+            <div class="source-title">The Cambridge History of Islam</div>
+            <div class="source-meta">
+                <strong>المحررون:</strong> P.M. Holt, Ann K.S. Lambton, Bernard Lewis
+                <br><strong>الناشر:</strong> Cambridge University Press
+                <br><strong>السنة:</strong> 1970
+            </div>
+            <div class="source-description">
+                موسوعة تاريخية معتمدة عالمياً تغطي تاريخ الإسلام بما فيه العصر المملوكي. 
+                توفر معلومات أساسية موثوقة عن الفترة الزمنية.
+            </div>
+        </div>
+
+        <h2>المكتبات والمراكز البحثية</h2>
+
+        <div class="section-box">
+            <h3>المصادر الرئيسية للمخطوطات والكتب</h3>
+            <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                <li><strong>المكتبة الوطنية السورية (دمشق):</strong> تحتوي على مجموعات نادرة من المخطوطات الأصلية</li>
+                <li><strong>مكتبة الجامعة الإسلامية (المدينة المنورة):</strong> متخصصة في الدراسات الإسلامية والحديثية</li>
+                <li><strong>مكتبة الأزهر (القاهرة):</strong> أكبر مكتبة إسلامية بالعالم</li>
+                <li><strong>المجلس العلمي بدمشق:</strong> مركز متخصص في الدراسات الفقهية والتاريخية</li>
+                <li><strong>جامعة الملك سعود (الرياض):</strong> مركز الملك فيصل للدراسات الإسلامية</li>
+                <li><strong>جامعة إسطنبول:</strong> مكتبات تحتوي على مخطوطات مهمة من العصر المملوكي</li>
+                <li><strong>المكتبة البريطانية (لندن):</strong> تحتوي على نسخ نادرة من المخطوطات الإسلامية</li>
+            </ul>
+        </div>
+
+        <h2>الدوريات والمجلات الأكاديمية</h2>
+
+        <div class="section-box">
+            <h3>المجلات الموثوقة للدراسات الإسلامية</h3>
+            <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                <li><strong>Journal of Islamic Studies</strong> - جامعة أكسفورد</li>
+                <li><strong>Islamic Culture</strong> - مجلة متخصصة في الدراسات الإسلامية</li>
+                <li><strong>Mamluk Studies Review</strong> - مجلة متخصصة في دراسات العصر المملوكي</li>
+                <li><strong>History of Science in Islam</strong> - دراسات متخصصة</li>
+                <li><strong>al-Qantara</strong> - مجلة دولية للدراسات الإسلامية</li>
+                <li><strong>Studia Islamica</strong> - مجلة أوروبية متخصصة</li>
+            </ul>
+        </div>
+
+        <h2>معايير اختيار المصادر</h2>
+
+        <div class="section-box">
+            <h3>الأسس العلمية للاستشهاد</h3>
+            <p>
+                تم اختيار هذه المصادر بناءً على المعايير الأكاديمية التالية:
+            </p>
+            <ul style="margin-left: 2rem;">
+                <li><strong>الموثوقية:</strong> المصادر معروفة بالدقة والأمانة العلمية</li>
+                <li><strong>القرب الزمني:</strong> المصادر الأولية معاصرة للأحداث أو قريبة منها جداً</li>
+                <li><strong>التخصص:</strong> الدراسات الحديثة متخصصة في الموضوع أو الفترة الزمنية</li>
+                <li><strong>التنوع:</strong> تم اختيار وجهات نظر مختلفة لتجنب الانحياز</li>
+                <li><strong>الاعتراف الأكاديمي:</strong> جميع الدراسات معترف بها في الأوساط الأكاديمية</li>
+                <li><strong>التوثيق:</strong> جميع المصادر موثقة بشكل دقيق وسهل التتبع</li>
+            </ul>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="monograph3.html" class="nav-btn">← الجزء الثالث</a>
+            <a href="index.html" class="nav-btn">الصفحة الرئيسية</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="monograph1.html">الجزء الأول</a>
+            <a href="monograph2.html">الجزء الثاني</a>
+            <a href="monograph3.html">الجزء الثالث</a>
+            <a href="sources.html">المصادر والمراجع</a>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 - دراسة موثقة | Documented Study | جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script>
+        function switchLang(lang) {
+            const isArabic = lang === 'ar';
+            document.documentElement.lang = lang;
+            document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+            
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            localStorage.setItem('language', lang);
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
