@@ -6,7 +6,7 @@ A small Arabic web archive of the letters between Imam Muhyi al-Din al-Nawawi an
 
 **Status:** complete as a first version (4 letters, 12+ quotes, 3 sources).
 
-## Screenshots
+<!--## Screenshots
 
 <!-- ![Letters with original text and analysis](docs/screenshots/letters.png) -->
 <!-- ![Sources](docs/screenshots/sources.png) -->
