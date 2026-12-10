@@ -6,10 +6,51 @@ A small Arabic web archive of the letters between Imam Muhyi al-Din al-Nawawi an
 
 **Status:** complete as a first version (4 letters, 12+ quotes, 3 sources).
 
-<!--## Screenshots
+---
 
-<!-- ![Letters with original text and analysis](docs/screenshots/letters.png) -->
-<!-- ![Sources](docs/screenshots/sources.png) -->
+## Screenshots
+
+### Overview
+<div align="center">
+  <img src="docs/screenshots/overview.png" alt="Overview tab" width="800">
+</div>
+
+The landing tab: a short introduction to the project, key figures (4 letters, 3 verified sources, 12+ original texts), an academic note that every quote comes from a verified source, and the historical context of the period.
+
+### Sources
+<div align="center">
+  <img src="docs/screenshots/sources.png" alt="Sources tab" width="800">
+</div>
+
+The three references used in the archive, each with its author, a short description, and buttons to download the PDF or preview it, so readers can check every quote themselves.
+
+### Letter 1: Advice on justice among the subjects (658 AH)
+<div align="center">
+  <img src="docs/screenshots/letter-1.png" alt="Letter 1" width="800">
+</div>
+
+Written when al-Nawawi learned that the people of the Levant were suffering from drought and high prices. The card shows the occasion, the full letter text (expandable), the key quote with its source, and the lessons drawn from it.
+
+### Letter 2: Against seizing the subjects' property (659 AH)
+<div align="center">
+  <img src="docs/screenshots/letter-2.png" alt="Letter 2" width="800">
+</div>
+
+After the war with the Tatars, the Sultan ordered privately held lands to be taken as state property. Al-Nawawi's firm reply is shown with two quotes: his main position and the legal rule he relied on.
+
+### Letter 3: Defending the rights of jurists and scholars (659–660 AH)
+<div align="center">
+  <img src="docs/screenshots/letter-3.png" alt="Letter 3" width="800">
+</div>
+
+A response to a decree that restricted jurists from moving between schools and cut into their livelihoods. The quotes highlight al-Nawawi's case for honoring scholars and the hadith he cited from Sahih al-Bukhari.
+
+### Letter 4: Reply to Ibn al-Najjar (660 AH)
+<div align="center">
+  <img src="docs/screenshots/letter-4.png" alt="Letter 4" width="800">
+</div>
+
+Addressed to a man who tried to introduce practices against the consensus of Muslims, such as seizing orchards. The quotes show the sharpness of al-Nawawi's defense of the truth and his appeal to scholarly consensus.
 
 ---
 
@@ -39,6 +80,7 @@ Plain HTML, CSS and JavaScript · data in `quotes-database.json` · saves additi
 ```
 index.html             The archive (open in any browser)
 quotes-database.json   Letters, quotes, sources, topics
+docs/screenshots/      Screenshots used in this README
 archive/               Earlier version (v1)
 ```
 
@@ -65,7 +107,7 @@ archive/               Earlier version (v1)
 
 1. [شرح صحيح مسلم – أبو الأشبال حسن الزهيري آل مندوه المنصوري المصري](https://turath.io/book/37026).
 2. [طبقات الشافعية الكبرى – تاج الدين عبد الوهاب بن علي السبكي الشافعي](https://arabic-books.amuslim.org/التاريخ/Web/6739/001.htm) – ترجمة الإمام النووي.
-3. [الكُنَّاشَة البَيْبَرْسِيَّة: فوائد من مراسلات الحافظ النووي مع السلطان الظاهر بيبرس – الباحث المهندس منتصر بن عبد الفتاح بن ظاهر بيبرس](https://www.islamancient.com/فوائد-من-مراسلات-الحافظ-النووي-مع-السل/).
+3. [الكُنَّاشَة البَيْبَرْسِيَّة: فوائد من مراسلات الحافظ النووي مع السلطان الظاهر بيبرس – الباحث المهندس منتصر بن عبد الفتاح بن ظاهر بيبرس](https://www.islamancient.com/فوائد-من-مراسلات-الحافظ-النووي-مع-السل/).
 
 ## License
 
