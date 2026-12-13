@@ -83,7 +83,6 @@ Plain HTML, CSS and JavaScript · data in `quotes-database.json` · saves additi
 index.html             The archive (open in any browser)
 quotes-database.json   Letters, quotes, sources, topics
 docs/screenshots/      Screenshots used in this README
-archive/               Earlier version (v1)
 ```
 
 ---
