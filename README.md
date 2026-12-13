@@ -22,7 +22,7 @@ The landing tab: a short introduction to the project, key figures (4 letters, 3 
   <img src="docs/screenshots/sources.png" alt="Sources tab" width="800">
 </div>
 
-The three references used in the archive, each with its author, a short description, and buttons to download the PDF or preview it, so readers can check every quote themselves.
+The three references used in the archive, each with its author, a short description, and buttons to open the source page or preview it, so readers can check every quote themselves.
 
 ### Letter 1: Advice on justice among the subjects (658 AH)
 <div align="center">
